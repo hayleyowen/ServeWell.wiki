@@ -8,3 +8,9 @@ Financial Page:
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
+
+**Church Creation:**
+1. Church Details
+***
+: Captures foundational information about the church, including its name, denomination, and the year it was established
+2.Contact Information: Collects essential contact details such as the primary contact person's name, email, phone number, and address.
