@@ -11,4 +11,4 @@ Financial Page:
 
 **Church Creation:**
 1. Church Details: Captures foundational information about the church, including its name, denomination, and the year it was established
-2.Contact Information: Collects essential contact details such as the primary contact person's name, email, phone number, and address.
+2. Contact Information: Collects essential contact details such as the primary contact person's name, email, phone number, and address.
