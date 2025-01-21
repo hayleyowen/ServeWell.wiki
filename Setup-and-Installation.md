@@ -1,3 +1,5 @@
+
+# Setup
 Start by cloning the repository: 
 ```console
 git clone https://github.com/seanb0/ServeWell.git
