@@ -10,5 +10,10 @@ You can do this by pressing the upload button and selecting a the correct file.
 # Database Implementation
 
 ## Postgres
-1. This project implements a PostgreSQL database hosted on the Vercel platform.
-1. Through Vercel's Neon integration, the database is also serverless
+1. Because this project is being deployed using Vercel, the Postgres database was chosen.
+1. Vercel has integrations for a Postgres database through Neon Console.
+1. By adding needing environment variables to the .env file, the database will connect to the project easily
+
+## Neon
+1. Neon's integration with Vercel made it the clear choice for managing the database
+1. Added to that, Neon offers a serverless database, meaning more easily altered by our team as a whole throughout the development process
