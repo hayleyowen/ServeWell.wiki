@@ -13,11 +13,17 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 ## Database Testing Page:
 1. You can see the database successfully connected to the project
 
+## Vercel Page:
+1. We are using Vercel to deploy the website.
+2. To access the Vercel page you need create an account and then connect the github or the code itself.
+3. Then use the deploy button and view the page. 
+
 ## Church Creation Page:
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
 1. Provide contact information, including email, phone, and address, in the second step.
 1. Create an admin account with a secure password in the final step.
 1. Click the Register Church button to submit
+
 
 
 
