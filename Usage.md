@@ -13,6 +13,10 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 ## Database Testing Page:
 1. You can see the database successfully connected to the project
 
+## Church Creation Page:
+1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
+1. Provide contact information, including email, phone, and address, in the second step.
+1. Create an admin account with a secure password in the final step.
 
 
 
