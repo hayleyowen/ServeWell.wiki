@@ -1,7 +1,7 @@
 # Church Creation: 
-1. allows users to register their church with all required details, ensuring a seamless onboarding process.
-1. implemented using Next.js and React and uses server-side and client-side functionality for form handling.
-1. Styling is done through modular CSS
+1. Enables users to register their church with all required details, ensuring a smooth onboarding process.
+1. Implemented using Next.js and React and uses server-side and client-side functionality for form handling.
+1. Features modular CSS for consistent styling
 
 # Financial Tracking: 
 To use the financial tracking either type in the data into the data table or upload a .xlsx file.
