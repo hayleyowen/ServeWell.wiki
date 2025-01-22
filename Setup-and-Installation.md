@@ -12,3 +12,11 @@ To run server locally:
 ```console
 pnpm run
 ```
+To run a development server of the project:
+```console
+pnpm dev
+```
+
+# Database Configuration
+To run the database locally, there are some .env parameters that Vercel requires:
+- DATABASE_URL
