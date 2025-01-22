@@ -10,6 +10,9 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
+## Database Testing Page:
+1. You can see the database successfully connected to the project
+
 
 
 
