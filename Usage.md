@@ -11,12 +11,6 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
 
-# Database Implementation
-
-## Postgres
-1. This project implements a PostgreSQL database hosted on the Vercel platform.
-1. Through Vercel's Neon integration, the database is also serverless
-
 
 
 
