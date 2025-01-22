@@ -4,10 +4,14 @@
 1. Features modular CSS for consistent styling
 
 # Financial Tracking: 
-To use the financial tracking either type in the data into the data table or upload a .xlsx file.
-You can do this by pressing the upload button and selecting a the correct file.
+1. To use the financial tracking either type in the data into the data table or upload a .xlsx file.
+1. You can do this by pressing the upload button and selecting a the correct file.
+1. To be able to use the data table itself you need to install some packages:
+1. npm install xlsx, npm install scheduler, react-spreadsheet, npm install chart.js, npm install react-chartjs-2
+1. These packages were chosen because it allows the user to be able to interact with the website using charts. It also allows a smooth integration. 
 
 # Member Tracking: 
+
 
 
 # Database Implementation
