@@ -17,7 +17,7 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
 1. Provide contact information, including email, phone, and address, in the second step.
 1. Create an admin account with a secure password in the final step.
-1. Finally, click the Register Church button to submit
+1. Click the Register Church button to submit
 
 
 
