@@ -6,12 +6,20 @@
 # Financial Tracking: 
 1. To use the financial tracking either type in the data into the data table or upload a .xlsx file.
 1. You can do this by pressing the upload button and selecting a the correct file.
+1. The charts are based on the first row of the sheet. If you want to have the charts represent specific info then it needs to be on the first row.
 1. To be able to use the data table itself you need to install some packages:
 1. npm install xlsx, npm install scheduler, react-spreadsheet, npm install chart.js, npm install react-chartjs-2
 1. These packages were chosen because it allows the user to be able to interact with the website using charts. It also allows a smooth integration. 
+1. If you upload a chart it will be saved in the database and will be displayed to the user automatically.
 
 # Member Tracking: 
-
+1. To use the financial tracking either type in the data into the data table or upload a .xlsx file.
+1. You can do this by pressing the upload button and selecting a the correct file.
+1. The charts are based on the first row of the sheet. If you want to have the charts represent specific info then it needs to be on the first row.
+1. To be able to use the data table itself you need to install some packages:
+1. npm install xlsx, npm install scheduler, react-spreadsheet, npm install chart.js, npm install react-chartjs-2
+1. These packages were chosen because it allows the user to be able to interact with the website using charts. It also allows a smooth integration. 
+1. If you upload a chart it will be saved in the database and will be displayed to the user automatically.
 
 
 # Database Implementation
