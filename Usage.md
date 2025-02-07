@@ -6,7 +6,14 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. You can use the side navigation bar to navigate through each ministry's homepage as well as shortcut to each of their respective data tracking pages. You can also use this bar to access your account settings. 
 
 ## Financial Page: 
-1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button. 
+1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
+1. When using the charts, it is based on the first row of the excel sheet. 
+1. You can make it full screen by pressing the "Full Screen" button.
+1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
+
+## Member Page: 
+1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
+1. When using the charts, it is based on the first row of the excel sheet. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
