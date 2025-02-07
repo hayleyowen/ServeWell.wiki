@@ -37,9 +37,13 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 ## Church Creation Page:
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
 1. Provide contact information, including email, phone, and address, in the second step.
-1. Create an admin account with a secure password in the final step.
 1. Click the Register Church button to submit
+1. Create a super admin account with a secure password in the final step.
+1. Click the Register button to submit
 
+## Ministry Creation Page
+1. Fill in the name of the new ministry, a brief description, and a budget
+1. Click register button to submit
 
 
 
