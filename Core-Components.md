@@ -31,6 +31,6 @@
 1. Neon's integration with Vercel made it the clear choice for managing the database
 1. Added to that, Neon offers a serverless database, meaning more easily altered by our team as a whole throughout the development process
 
-#Authentication
+# Authentication
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
 * We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
