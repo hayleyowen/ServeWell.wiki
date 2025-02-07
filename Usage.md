@@ -1,5 +1,14 @@
 You can access our website from this url: [ServeWell Vercel App](https://serve-well.vercel.app/)
 
+# Login and Signup
+## To Log In to ServeWell:
+1. Click the *"Login"* button on the homepage. 
+    * Options for Login: 
+        * Click *"Sign Up"* if you need to create an account. You can sign up with either an email and password or through a Google or GitHub account. You will automatically be logged in upon account creation. 
+        * Fill out the login form with your username or email and your password. Click *"Continue"* to log in. 
+        * Login using your Google or GitHub account. 
+        * Click *"Forgot Password?"* if you need to recover your account.
+
 # Navigation and Pages
 ## To navigate through pages:
 1. You can use the top navigation bar to access each ministry's homepage, click "Sign Out" to return to the login screen, click our logo to return to your homepage, or click the list icon to use our side navigation bar.
@@ -31,14 +40,7 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. Create an admin account with a secure password in the final step.
 1. Click the Register Church button to submit
 
-# Login and Signup
-## To login to ServeWell:
-1. Click the *"Login"* button on the homepage. 
- * Options for Login: 
-  - Click *"Sign Up"* if you need to create an account. You can sign up with either an email and password or through a Google or GitHub account. You will automatically be logged in upon account creation. 
-  - Fill out the login form with your username or email and your password. Click *"Continue"* to log in. 
-  - Login using your Google or GitHub account. 
-  - Click *"Forgot Password?"* if you need to recover your account.
+
 
 
 
