@@ -35,4 +35,4 @@ In order to view your SQL tables and data,
 1. Open a different terminal 
 2. Type ``` docker exec -it ServeWell mysql -u root -p ``` and type in the password listed as DB_PASSWORD in the .env file
 3. Once a SQL server is running, type ``` use ServeWell; ``` to enter the database.
-4. From there, you can see any and all data within the database
+4. From there, you can see any and all data within the database through SQL queries
