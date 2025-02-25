@@ -1,4 +1,3 @@
-You can access our website from this url: [ServeWell Vercel App](https://serve-well.vercel.app/)
 
 # Login and Signup
 ## To Log In to ServeWell:
@@ -26,13 +25,11 @@ You can access our website from this url: [ServeWell Vercel App](https://serve-w
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
-## Database Testing Page:
-1. You can see the database successfully connected to the project
-
-## Vercel Page:
-1. We are using Vercel to deploy the website.
-2. To access the Vercel page you need create an account and then connect the github or the code itself.
-3. Then use the deploy button and view the page. 
+## Admin Assignment Page:
+* You can see all admins and whether or not they have been assigned to a ministry
+* Only Superadmins are permitted to see this page
+* Click on the Select Ministry button on each unassigned admin to assign them
+* Once they are assigned, refresh the page and you can see a green box saying that they are assigned
 
 ## Church Creation Page:
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
