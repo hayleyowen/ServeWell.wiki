@@ -1,5 +1,5 @@
 
-# Login and Signup
+# User Login and Signup
 ## To Log In to ServeWell:
 1. Click the **"Login"** button on the homepage. 
     * **Options for Login:** 
@@ -16,30 +16,33 @@
 1. You can click the "logout" button to logout at any time. 
 1. After logging in, you should automatically be taken to your user homepage. Additionally, clicking login again on the landing page will take you to your user homepage. You can navigate through your ministries on this homepage. 
 
+## Landing Page
+1. If your church is new to our website, you can click the "Create a New Church" button on this page to navigate to the Church Creation page. 
+1. If you already have an account with us click the "Login" button to login.
 
-## Financial Page: 
+## Financial Page 
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
 1. When using the charts, it is based on the first row of the excel sheet. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
-## Member Page: 
+## Member Page
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
 1. When using the charts, it is based on the first row of the excel sheet. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
-## Admin Assignment Page:
+## Admin Assignment Page
 * You can see all admins and whether or not they have been assigned to a ministry
 * Only Superadmins are permitted to see this page
 * Click on the Select Ministry button on each unassigned admin to assign them
 * Once they are assigned, refresh the page and you can see a green box saying that they are assigned
 
-## Church Creation Page:
+## Church Creation Page
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
 1. Provide contact information, including email, phone, and address, in the second step.
 1. Click the Register Church button to submit
-1. Create a super admin account with a secure password in the final step.
+1. Create a SuperAdmin account with a secure password in the final step.
 1. Click the Register button to submit
 
 ## Ministry Creation Page
