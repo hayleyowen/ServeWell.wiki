@@ -10,8 +10,10 @@
 
 # Navigation and Pages
 ## To navigate through pages:
-1. You can use the top navigation bar to access each ministry's homepage, click "Sign Out" to return to the login screen, click our logo to return to your homepage, or click the list icon to use our side navigation bar.
-1. You can use the side navigation bar to navigate through each ministry's homepage as well as shortcut to each of their respective data tracking pages. You can also use this bar to access your account settings. 
+1. You can click on the ServeWell logo on the top left of the top navigation bar to return to the landing page of the website.
+1. You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on a ministry leads you to the Ministry's homepage where you can then navigate to the tracking pages. As a shortcut to these pages, hovering over each ministry reveals a dropdown menu containing that ministry's tracking pages. 
+1. You can click the "Settings" button to access the settings page. Here, if you are a SuperAdmin of a church, you can also access the Admin Assignment page and the Ministry Creation page. 
+1. You can click the "logout" button to logout at any time. 
 
 ## Financial Page: 
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
