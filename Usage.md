@@ -28,6 +28,7 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
+1. You can press the create column and row buttons to make the sheet bigger.
 
 ## Member Page
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
@@ -38,6 +39,7 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
+1. You can press the create column and row buttons to make the sheet bigger.
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
