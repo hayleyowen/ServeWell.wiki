@@ -31,6 +31,7 @@
 1. When using the charts, it is based on the first row of the excel sheet. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
+1. Use the search bar to quickly find members by name, contact information, or any other member details.
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
