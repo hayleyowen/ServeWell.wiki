@@ -28,7 +28,7 @@
 1. You can add another one by double clicking.
 1. The double menu option will also give you an option to edit the event.
 
-## Media Archive
+# Media Archive:
 1. To upload a video, click the "add media" button and copy the youtube video url
 1. To delete a video, click the red X in the top right corner of each video
 1. Videos can be played directly in the browser by clicking the play button on the video card.
