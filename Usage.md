@@ -25,6 +25,8 @@
 1. When using the charts, it is based on the first row of the excel sheet. 
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
+1. You can create different sheets using the Create Chart button and typing in a name. 
+1. You can move to different tabs by clicking the different tabs.
 
 ## Member Page
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
@@ -32,10 +34,13 @@
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 1. Use the search bar to quickly find members by name, contact information, or any other member details.
+1. You can create different sheets using the Create Chart button and typing in a name. 
+1. You can move to different tabs by clicking the different tabs.
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
 1. When using the calendar, everyday will have their own individual events.
+1. To delete the event you can either press the X or double click the event and then delete it.
 
 ## Admin Assignment Page
 * You can see all admins and whether or not they have been assigned to a ministry
