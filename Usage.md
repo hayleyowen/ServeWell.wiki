@@ -32,6 +32,10 @@
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 
+## Calendar Page
+1. You can double click each day on the calendar to add a event or to edit an event.
+1. When using the calendar, everyday will have their own individual events.
+
 ## Admin Assignment Page
 * You can see all admins and whether or not they have been assigned to a ministry
 * Only Superadmins are permitted to see this page
