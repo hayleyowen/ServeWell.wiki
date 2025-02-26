@@ -26,6 +26,7 @@
 1. You can make it full screen by pressing the "Full Screen" button.
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 1. You can create different sheets using the Create Chart button and typing in a name. 
+1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
 
 ## Member Page
@@ -35,6 +36,7 @@
 1. You can use the "Chart" button to find the charts, as of right now there is only a pi chart. 
 1. Use the search bar to quickly find members by name, contact information, or any other member details.
 1. You can create different sheets using the Create Chart button and typing in a name. 
+1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
 
 ## Calendar Page
