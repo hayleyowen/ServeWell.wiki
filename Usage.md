@@ -58,6 +58,12 @@
 1. You can click the button "Create a New Ministry" to access the Ministry Creation page if you are a SuperAdmin of a church. 
 1. There is a form to update your user details including your email, username, or password. Fill out the form and hit the "Submit" button when you are done to change your details. 
 
+## Media Page
+1. You can upload any video file by clicking the "Upload" button.
+1. The video player supports standard playback controls (play, pause, volume, fullscreen).
+1. Videos can be organized by video type
+1. super admin can remove videos
+
 
 
 
