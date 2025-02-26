@@ -21,6 +21,12 @@
 1. These packages were chosen because it allows the user to be able to interact with the website using charts. It also allows a smooth integration. 
 1. If you upload a chart it will be saved in the database and will be displayed to the user automatically.
 
+# Calendar Tracking:
+1. To use the calendar you can double click on the day that you want to add a event
+1. To delete double click again and a menu will appear and give you options. Delete is one of them.
+1. You can add another one by double clicking.
+1. The double menu option will also give you an option to edit the event.
+
 # Database Implementation
 ## Docker Container
 * Due to future implementation concerns and team consistency, our team chose to convert our build from a Postgres-Neon database management system to a Docker container-ized database management system that runs MySQL to allow database interactions
