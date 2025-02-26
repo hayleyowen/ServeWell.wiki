@@ -33,6 +33,7 @@
 1. To delete a video, click the red X in the top right corner of each video
 1. Videos can be played directly in the browser by clicking the play button on the video card.
 
+
 # Database Implementation
 ## Docker Container
 * Due to future implementation concerns and team consistency, our team chose to convert our build from a Postgres-Neon database management system to a Docker container-ized database management system that runs MySQL to allow database interactions
