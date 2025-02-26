@@ -14,6 +14,8 @@
 1. You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on a ministry leads you to the Ministry's homepage where you can then navigate to the tracking pages. As a shortcut to these pages, hovering over each ministry reveals a dropdown menu containing that ministry's tracking pages. 
 1. You can click the "Settings" button to access the settings page. Here, if you are a SuperAdmin of a church, you can also access the Admin Assignment page and the Ministry Creation page. 
 1. You can click the "logout" button to logout at any time. 
+1. After logging in, you should automatically be taken to your user homepage. Additionally, clicking login again on the landing page will take you to your user homepage. You can navigate through your ministries on this homepage. 
+
 
 ## Financial Page: 
 1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
@@ -43,6 +45,11 @@
 ## Ministry Creation Page
 1. Fill in the name of the new ministry, a brief description, and a budget
 1. Click register button to submit
+
+## Settings Page
+1. You can click the button "Admin Assignment Page" to access the Admin Assignment page if you are a SuperAdmin of a church. 
+1. You can click the button "Create a New Ministry" to access the Ministry Creation page if you are a SuperAdmin of a church. 
+1. There is a form to update your user details including your email, username, or password. Fill out the form and hit the "Submit" button when you are done to change your details. 
 
 
 
