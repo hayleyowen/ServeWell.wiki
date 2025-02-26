@@ -28,6 +28,8 @@
 # Authentication
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
 * We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
+## Auth0 Management API
+* We are currently attempting to use Auth0's Management API to update our user's email, username, or password at their request. We are using [API Connection Docs](https://auth0.com/docs/api/management/v2/connections/post-connections) to set up a connection and [API Update Users Docs](https://auth0.com/docs/api/management/v2/users/patch-users-by-id) to update the user's information. This is still currently under development. 
 ## Role-Based Access Control (RBAC)
 * Right now, our RBAC is not completely integrated throughout our project
 * To showcase our proof-of-concept, you can see that if you don't have SuperAdmin privileges, you cannot access the SuperAdmin homepage or any other paths beyond it
