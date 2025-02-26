@@ -20,6 +20,7 @@
 1. npm install xlsx, npm install scheduler, react-spreadsheet, npm install chart.js, npm install react-chartjs-2
 1. These packages were chosen because it allows the user to be able to interact with the website using charts. It also allows a smooth integration. 
 1. If you upload a chart it will be saved in the database and will be displayed to the user automatically.
+1. The search feature allows you to filter members by any field (name, phone, email, address, etc.).
 
 # Calendar Tracking:
 1. To use the calendar you can double click on the day that you want to add a event
