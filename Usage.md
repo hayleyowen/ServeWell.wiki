@@ -17,11 +17,14 @@
 1. After logging in, you should automatically be taken to your user homepage. Additionally, clicking login again on the landing page will take you to your user homepage. You can navigate through your ministries on this homepage. 
 
 ## Landing Page
+1. If you are not registered to a church (i.e you are a new user), you will see the "Create a New Church" button and a "Request Assignment" button
+1. When you click on "Request Assignment", it will display all churches registered to ServeWell for you to select.
+1. This will send your request to the superadmin of that church for review. You will not be able to access any information or pages until you've been accepted by the church's superadmin.
 1. If your church is new to our website, you can click the "Create a New Church" button on this page to navigate to the Church Creation page. 
 1. If you already have an account with us click the "Login" button to login.
 
 ##Ministry Homepage
-1. Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button. 
+1. Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button.
 1. For SuperAdmin, in the bottom right corner, there is an option to delete the ministry. 
 
 ## Financial Page 
@@ -57,7 +60,8 @@
 * You can see all admins and whether or not they have been assigned to a ministry
 * Only Superadmins are permitted to see this page
 * Click on the Select Ministry button on each unassigned admin to assign them
-* Once they are assigned, refresh the page and you can see a green box saying that they are assigned
+* Click on the Reject button to deny a user's assignment request
+* Once they are assigned, refresh the page and you can see a green box saying that they are assigned and accepted
 
 ## Church Creation Page
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
@@ -81,6 +85,11 @@
 1. The video player supports standard playback controls (play, pause, volume, fullscreen).
 1. Videos can be organized by video type
 1. super admin can remove videos
+
+## User Homepage
+1. On this page, you can see all ministries in the ServeWell database
+1. Clicking on any of the ministries' button will take you to that ministry's homepage
+1. If you are not registered to a church, you will not see and buttons, and it will tell you to go back to the Splash page and request access to a church
 
 
 
