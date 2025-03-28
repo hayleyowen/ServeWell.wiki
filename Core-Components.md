@@ -27,6 +27,7 @@
 1. The search feature allows you to filter members by any field (name, phone, email, address, etc.).
 1. If you create a new tab sheet, it will be empty.
 1. You can press the create column and row buttons to make the sheet bigger.
+1. If you click on the "contact" button, you can contact a member by email
 
 # Calendar Tracking:
 1. To use the calendar you can double click on the day that you want to add a event
