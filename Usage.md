@@ -66,7 +66,8 @@
 ## Settings Page
 1. You can click the button "Admin Assignment Page" to access the Admin Assignment page if you are a SuperAdmin of a church. 
 1. You can click the button "Create a New Ministry" to access the Ministry Creation page if you are a SuperAdmin of a church. 
-1. There is a form to update your user details including your email, username, or password. Fill out the form and hit the "Submit" button when you are done to change your details. 
+1. For SuperAdmin, there is a form to update your church's details. To do this, fill out all fields of the form and hit "Save Changes". 
+1. For SuperAdmin, there is a form to update a ministry's details. To do this, fill out all fields of the form and hit "Save Changes". 
 
 ## Media Page
 1. You can upload any video file by clicking the "Upload" button.
