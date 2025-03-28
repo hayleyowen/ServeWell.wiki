@@ -46,6 +46,7 @@
 1. You can move to different tabs by clicking the different tabs.
 1. You can press the create column and row buttons to make the sheet bigger.
 1. You can have multiple different files uploaded to the database and they can be retrieved. 
+1. click contact button to send a email to a member
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
