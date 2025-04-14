@@ -23,7 +23,7 @@
 1. If your church is new to our website, you can click the "Create a New Church" button on this page to navigate to the Church Creation page. 
 1. If you already have an account with us click the "Login" button to login.
 
-##Ministry Homepage
+## Ministry Homepage
 1. Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button.
 1. For SuperAdmin, in the bottom right corner, there is an option to delete the ministry. 
 
