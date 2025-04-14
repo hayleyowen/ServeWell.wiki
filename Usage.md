@@ -35,7 +35,7 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
-1. You can press the create column and row buttons to make the sheet bigger.
+1. You can write in the most right or bottom row and column to make the sheet bigger.
 1. You can have multiple different files uploaded to the database and they can be retrieved. 
 
 ## Member Page
@@ -47,9 +47,10 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
-1. You can press the create column and row buttons to make the sheet bigger.
+1. You can write in the most right or bottom row and column to make the sheet bigger.
 1. You can have multiple different files uploaded to the database and they can be retrieved. 
 1. click contact button to send a email to a member
+1. There is a permanent tab called "Member Tab". This tab has specific info that can be changed.
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
