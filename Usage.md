@@ -15,8 +15,10 @@
 1. You can click the "Settings" button to access the settings page. Here, if you are a SuperAdmin of a church, you can also access the Admin Assignment page and the Ministry Creation page, and you can update the details of your church and each ministry. 
 1. You can click the "logout" button to logout at any time. 
 1. After logging in, you should automatically be taken to your user homepage.
+
 ## Landing Page
-1. If you already have an account with us click the "Login" button to login.
+1. If you already have an account with us, click the "Login" button to login.
+1. If you do not have an account with us and wish to sign up, click the "Login" button, and then click "sign up" on the following page. 
 
 ## User Homepage
 1. If you are not registered to a church (i.e you are a new user), you will see the "Create a New Church" button and a "Request Assignment" button
