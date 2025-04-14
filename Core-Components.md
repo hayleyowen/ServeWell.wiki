@@ -47,17 +47,18 @@
 
 # Authentication
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
-* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
+* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. * Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
 
 ## Auth0 Management API
 * We are currently attempting to use Auth0's Management API to update our user's email, username, or password at their request. We are using [API Connection Docs](https://auth0.com/docs/api/management/v2/connections/post-connections) to set up a connection and [API Update Users Docs](https://auth0.com/docs/api/management/v2/users/patch-users-by-id) to update the user's information. This is still currently under development. 
 
 ## Role-Based Access Control (RBAC)
-* Right now, our RBAC is not completely integrated throughout our project
-* To showcase our proof-of-concept, you can see that if you don't have SuperAdmin privileges, you cannot access the SuperAdmin homepage or any other paths beyond it
+* As of 4/14/25, our project's navigable routes are guarded via RBAC
 * There are 3 different roles with their own specific privileges within our application : ("BaseUser", "MinistryAdmin","SuperAdmin")
-* These roles will be used to fully integrate the RBAC in our project
+* The "Base User" role can only access the user homepage and the church creation page
+* The "Ministry Admin" role can access everything the "Base User" can plus their ministry's specific routes (finances, member tracking, and calendar)
+* The "Super Admin" role can access all routes currently, but in the next sprint, they will be able to access any routes associated with their church
 
 ## Next.js Middleware
 * In order to guard our API routes and pages, our project uses Next.js's middleware feature to do this.
-* It uses Auth0's UserID to track who is logged in, and then it will get that user's roleID to check their permissions on every single page
+* It uses Auth0's UserID to track who is logged in, and then it gets that user's roleID to check their permissions on every navigable page
