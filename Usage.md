@@ -10,18 +10,23 @@
 
 # Navigation and Pages
 ## To navigate through pages:
-1. You can click on the ServeWell logo on the top left of the top navigation bar to return to the landing page of the website.
-1. You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on a ministry leads you to the Ministry's homepage where you can then navigate to the tracking pages. As a shortcut to these pages, hovering over each ministry reveals a dropdown menu containing that ministry's tracking pages. 
-1. You can click the "Settings" button to access the settings page. Here, if you are a SuperAdmin of a church, you can also access the Admin Assignment page and the Ministry Creation page. 
+1. You can click on the ServeWell logo on the top left of the top navigation bar to return to your church homepage.
+1. You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on "Homepage" in the dropdown menu leads you to the Ministry's homepage where you can then navigate to the tracking pages. From there you can navigate to the respective tracking pages of the Ministry. As a shortcut, these pages are also accessible through the dropdown. 
+1. You can click the "Settings" button to access the settings page. Here, if you are a SuperAdmin of a church, you can also access the Admin Assignment page and the Ministry Creation page, and you can update the details of your church and each ministry. 
 1. You can click the "logout" button to logout at any time. 
-1. After logging in, you should automatically be taken to your user homepage. Additionally, clicking login again on the landing page will take you to your user homepage. You can navigate through your ministries on this homepage. 
-
+1. After logging in, you should automatically be taken to your user homepage.
 ## Landing Page
-1. If you are not registered to a church (i.e you are a new user), you will see the "Create a New Church" button and a "Request Assignment" button
-1. When you click on "Request Assignment", it will display all churches registered to ServeWell for you to select.
-1. This will send your request to the superadmin of that church for review. You will not be able to access any information or pages until you've been accepted by the church's superadmin.
-1. If your church is new to our website, you can click the "Create a New Church" button on this page to navigate to the Church Creation page. 
 1. If you already have an account with us click the "Login" button to login.
+
+## User Homepage
+1. If you are not registered to a church (i.e you are a new user), you will see the "Create a New Church" button and a "Request Assignment" button
+1. When you click on "Request Assignment", it will display all churches registered to ServeWell for you to select. This will send your request to the superadmin of that church for review. You will not be able to access any information or pages until you've been accepted by the church's superadmin.
+1. If your church is new to our website, you can click the "Create a New Church" button on this page to navigate to the Church Creation page. 
+1. Once you are assigned to a church, you can navigate through your ministries on this homepage, and access the church's tracking pages. 
+
+## Church Tracking Homepage
+1. Here you can navigate through your church's tracking pages by clicking the corresponding page's button.
+1. For SuperAdmin, in the bottom right corner, there is an option to delete the church. 
 
 ## Ministry Homepage
 1. Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button.
@@ -35,7 +40,7 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
-1. You can write in the most right or bottom row and column to make the sheet bigger.
+1. You can press the create column and row buttons to make the sheet bigger.
 1. You can have multiple different files uploaded to the database and they can be retrieved. 
 
 ## Member Page
@@ -47,10 +52,9 @@
 1. You can create different sheets using the Create Chart button and typing in a name. 
 1. To create an empty table you have to create the tab.
 1. You can move to different tabs by clicking the different tabs.
-1. You can write in the most right or bottom row and column to make the sheet bigger.
+1. You can press the create column and row buttons to make the sheet bigger.
 1. You can have multiple different files uploaded to the database and they can be retrieved. 
-1. click contact button to send a email to a member
-1. There is a permanent tab called "Member Tab". This tab has specific info that can be changed.
+1. Click the contact button to send a email to a member
 
 ## Calendar Page
 1. You can double click each day on the calendar to add a event or to edit an event.
@@ -58,22 +62,19 @@
 1. To delete the event you can either press the X or double click the event and then delete it.
 
 ## Admin Assignment Page
-* You can see all admins and whether or not they have been assigned to a ministry
-* Only Superadmins are permitted to see this page
-* Click on the Select Ministry button on each unassigned admin to assign them
-* Click on the Make a Super Admin button to promote a user to the Superadmin role for that church
-* Click on the Remove button to deny a user's assignment request or remove a current Ministry Admin from their church
-* Once they are assigned, refresh the page and you can see a green box saying what ministry they've been assigned to
+* You can see all admins and whether or not they have been assigned to a ministry. 
+* Only Superadmins are permitted to see this page. 
+* Click on the Select Ministry button on each unassigned admin to assign them. 
+* Click on the Reject button to deny a user's assignment request
+* Once they are assigned, refresh the page and you can see a green box saying that they are assigned and accepted
 
 ## Church Creation Page
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
 1. Provide contact information, including email, phone, and address, in the second step.
 1. Click the Register Church button to submit
-1. Create a SuperAdmin account with a secure password in the final step.
-1. Click the Register button to submit
 
 ## Ministry Creation Page
-1. Fill in the name of the new ministry, a brief description, and a budget
+1. Fill in the name of the new ministry and a brief description
 1. Click register button to submit
 
 ## Settings Page
@@ -88,10 +89,6 @@
 1. Videos can be organized by video type
 1. super admin can remove videos
 
-## User Homepage
-1. On this page, you can see all ministries in the ServeWell database
-1. Clicking on any of the ministries' button will take you to that ministry's homepage
-1. If you are not registered to a church, you will not see and buttons, and it will tell you to go back to the Splash page and request access to a church
 
 
 
