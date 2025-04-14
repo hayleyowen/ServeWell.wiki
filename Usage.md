@@ -61,8 +61,9 @@
 * You can see all admins and whether or not they have been assigned to a ministry
 * Only Superadmins are permitted to see this page
 * Click on the Select Ministry button on each unassigned admin to assign them
-* Click on the Reject button to deny a user's assignment request
-* Once they are assigned, refresh the page and you can see a green box saying that they are assigned and accepted
+* Click on the Make a Super Admin button to promote a user to the Superadmin role for that church
+* Click on the Remove button to deny a user's assignment request or remove a current Ministry Admin from their church
+* Once they are assigned, refresh the page and you can see a green box saying what ministry they've been assigned to
 
 ## Church Creation Page
 1. Fill in your church’s details (e.g., name, denomination) in the first step of the form
