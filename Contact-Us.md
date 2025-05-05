@@ -1,5 +1,7 @@
 # For User Questions
-insert James's contact info here
+James McMahan
+Email: jamespatrickmc412@gmail.com
 
 # For Developer Questions
-insert Sean's contact info here
+Sean Bell:
+Email: Slb094@latech.edu
