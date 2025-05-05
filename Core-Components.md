@@ -45,19 +45,26 @@
 ## Docker Container
 * Due to future implementation concerns and team consistency, our team chose to convert our build from a Postgres-Neon database management system to a Docker container-ized database management system that runs MySQL to allow database interactions. 
 
-# Protecting APIs and Navigable routes
+# Protecting APIs and Navigable Routes
 * Due to our project involving a database communicating with a website, the connections and data traveling between the two need to be protected
 * Our project is protected by two methods: Middleware for all of our navigable routes, and a combination of Server-Side Validation and Authorization for our API routes
 * In order to validate and authorize users, our project implements a Role-Based Access Control (RBAC) System
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
-* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. * Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
+
+## Authentication
+* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. * Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well.
 
 ## Role-Based Access Control (RBAC)
-* As of 4/14/25, our project's navigable routes are guarded via RBAC
+* Our project's navigable routes are guarded via RBAC through the Middleware.ts file
 * There are 3 different roles with their own specific privileges within our application : ("BaseUser", "MinistryAdmin","SuperAdmin")
 * The "Base User" role can only access the user homepage and the church creation page
 * The "Ministry Admin" role can access everything the "Base User" can plus their ministry's specific routes (finances, member tracking, and calendar)
 * The "Super Admin" role can access all routes currently, but in the next sprint, they will be able to access any routes associated with their church
+
+## Server-Side Validation and Authorization
+* In order to ensure valid data, types, format, etc. for our project, we used Zod schemas to make sure that all API calls were protected
+* Almost every API route has a Zod schema associated with it
+* In order to authorize our project's API routes, we made sure that each user was verified to manipulate the data based on their Auth0ID and their church and ministry ID's
 
 ## Next.js Middleware
 * In order to guard our API routes and pages, our project uses Next.js's middleware feature to do this.
