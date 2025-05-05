@@ -52,7 +52,8 @@
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
 
 ## Authentication
-* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. * Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well.
+* We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. 
+* Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well.
 
 ## Role-Based Access Control (RBAC)
 * Our project's navigable routes are guarded via RBAC through the Middleware.ts file
