@@ -45,7 +45,10 @@
 ## Docker Container
 * Due to future implementation concerns and team consistency, our team chose to convert our build from a Postgres-Neon database management system to a Docker container-ized database management system that runs MySQL to allow database interactions. 
 
-# Authentication
+# Protecting APIs and Navigable routes
+* Due to our project involving a database communicating with a website, the connections and data traveling between the two need to be protected
+* Our project is protected by two methods: Middleware for all of our navigable routes, and a combination of Server-Side Validation and Authorization for our API routes
+* In order to validate and authorize users, our project implements a Role-Based Access Control (RBAC) System
 * Because of the project's specific needs for a detailed role-based access system, we chose Auth0 as our authentication provider. 
 * We used Auth0's email and password login system with username creation. We also added social connections to be able to login through Google and Github. * Auth0 has built-in account recovery and built-in login and account creation pages that we utilized in our project as well. 
 
