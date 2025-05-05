@@ -1,7 +1,7 @@
 
 # User Login and Signup
 ## To Log In or Sign Up to ServeWell:
-1. Click the **"Login or Sign Up"** button on the homepage. 
+*  Click the **"Login or Sign Up"** button on the homepage. 
     * **Options for Login:** 
         * Click **"Sign Up"** if you need to create an account. You can sign up with either an email and password or through a Google or GitHub account. You will automatically be logged in upon account creation. 
         * Fill out the login form with your username or email and your password. Click **"Continue"** to log in. 
@@ -10,14 +10,14 @@
 
 # Navigation and Pages
 ## To navigate through pages:
-1. You can click on the ServeWell logo on the top left of the top navigation bar to return to your church homepage.
-1. You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on "Homepage" in the dropdown menu leads you to the Ministry's homepage where you can then navigate to the tracking pages. From there you can navigate to the respective tracking pages of the Ministry. As a shortcut, these pages are also accessible through the dropdown. 
-1. You can click the "logout" button to logout at any time. 
-1. After logging in, you should automatically be taken to your user homepage.
+* You can click on the ServeWell logo on the top left of the top navigation bar to return to your church homepage.
+* You can use the top navigation bar to access each ministry's homepage and their respective tracking pages. Clicking on "Homepage" in the dropdown menu leads you to the Ministry's homepage where you can then navigate to the tracking pages. From there you can navigate to the respective tracking pages of the Ministry. As a shortcut, these pages are also accessible through the dropdown. 
+* You can click the "logout" button to logout at any time. 
+* After logging in, you should automatically be taken to your user homepage.
 
 ## Landing Page
-1. If you already have an account with us, click the "Login or Sign Up" button to login.
-1. If you do not have an account with us and wish to sign up, click the "Login or Sign Up" button, and then click "sign up" on the following page. 
+* If you already have an account with us, click the "Login or Sign Up" button to login.
+* If you do not have an account with us and wish to sign up, click the "Login or Sign Up" button, and then click "sign up" on the following page. 
 
 ## User Homepage
 * If you are not registered to a church (i.e you are a new user), you will see the "Create a New Church" button and a "Request Assignment" button
@@ -27,40 +27,40 @@
 * Once you are assigned to a church, you can navigate through your ministries on this homepage, access the church's tracking pages, and access the SuperAdmin Tools page. 
 
 ## Church Tracking Homepage
-1. Here you can navigate through your church's tracking pages by clicking the corresponding page's button.
+* Here you can navigate through your church's tracking pages by clicking the corresponding page's button.
 
 ## Ministry Homepage
-1. Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button.
-1. In the bottom right corner, there is an option to delete the ministry for SuperAdmin.
+* Here you can navigate through your ministry's tracking pages by clicking the corresponding page's button.
+* In the bottom right corner, there is an option to delete the ministry for SuperAdmin.
 
 ## Financial Page 
-1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
-1. When using the charts, it is based on the first row of the excel sheet. 
-1. You can make it full screen by pressing the "Full Screen" button.
-1. You can use the "Chart" button to find the charts, as of right now there is three different charts: line, pie. and bar. 
-1. You can create different sheets using the Create Chart button and typing in a name. 
-1. To create an empty table you have to create the tab.
-1. You can move to different tabs by clicking the different tabs.
-1. You can press the create column and row buttons to make the sheet bigger.
-1. You can have multiple different files uploaded to the database and they can be retrieved. 
+* You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
+* When using the charts, it is based on the first row of the excel sheet. 
+* You can make it full screen by pressing the "Full Screen" button.
+* You can use the "Chart" button to find the charts, as of right now there is three different charts: line, pie. and bar. 
+* You can create different sheets using the Create Chart button and typing in a name. 
+* To create an empty table you have to create the tab.
+* You can move to different tabs by clicking the different tabs.
+* You can press the create column and row buttons to make the sheet bigger.
+* You can have multiple different files uploaded to the database and they can be retrieved. 
 
 ## Member Page
-1. You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
-1. When using the charts, it is based on the first row of the excel sheet. 
-1. You can make it full screen by pressing the "Full Screen" button.
-1. You can use the "Chart" button to find the charts, as of right now there is three different charts: line, pie. and bar. 
-1. Use the search bar to quickly find members by name, contact information, or any other member details.
-1. You can create different sheets using the Create Chart button and typing in a name. 
-1. To create an empty table you have to create the tab.
-1. You can move to different tabs by clicking the different tabs.
-1. You can press the create column and row buttons to make the sheet bigger.
-1. You can have multiple different files uploaded to the database and they can be retrieved. 
-1. Click the contact button to send a email to a member
+* You can upload any .xlsx file to create a adjustable excel sheet by pressing the "Upload" file button.
+* When using the charts, it is based on the first row of the excel sheet. 
+* You can make it full screen by pressing the "Full Screen" button.
+* You can use the "Chart" button to find the charts, as of right now there is three different charts: line, pie. and bar. 
+* Use the search bar to quickly find members by name, contact information, or any other member details.
+* You can create different sheets using the Create Chart button and typing in a name. 
+* To create an empty table you have to create the tab.
+* You can move to different tabs by clicking the different tabs.
+* You can press the create column and row buttons to make the sheet bigger.
+* You can have multiple different files uploaded to the database and they can be retrieved. 
+* Click the contact button to send a email to a member
 
 ## Calendar Page
-1. You can double click each day on the calendar to add a event or to edit an event.
-1. When using the calendar, everyday will have their own individual events.
-1. To delete the event you can either press the X or double click the event and then delete it.
+* You can double click each day on the calendar to add a event or to edit an event.
+* When using the calendar, everyday will have their own individual events.
+* To delete the event you can either press the X or double click the event and then delete it.
 
 ## Admin Assignment Page
 * Only Superadmins are permitted to see this page. 
