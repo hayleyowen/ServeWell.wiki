@@ -13,7 +13,7 @@
 1. If you upload a chart it will be saved in the database and will be displayed to the user automatically.
 1. If you press create chart and you add a name you can create multiple different sheet tabs.
 1. If you create a new tab sheet, it will be empty.
-1. You can press the create column and row buttons to make the sheet bigger.
+1. You can press the create column and row buttons to make the sheet larger.
 
 # Member Tracking: 
 1. To use the financial tracking either type in the data into the data table or upload a .xlsx file.
